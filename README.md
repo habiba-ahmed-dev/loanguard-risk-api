@@ -1,8 +1,8 @@
-# Loan Risk Assessment API
+# LoanGuard Risk Assessment API
 
 A FastAPI service that scores a loan application. A rule-based risk engine computes a numeric score, a logistic regression model estimates the probability of default, and a decision engine turns both into a decision with an explanation.
 
-Built as a graduation project.
+The scoring service for LoanGuard, my solo BSc graduation project.
 
 ## Endpoints
 
